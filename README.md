@@ -149,7 +149,7 @@ Whether you work in a diagnostic laboratory, hospital, clinic or medical educati
   &nbsp;
   <img src="docs/screenshots/result-dark.png" alt="eGFR result in dark mode" width="210">
 </p>
-<sub>Application screenshots — add your actual screenshots to docs/screenshots/.</sub>
+
 
 </div>
 
