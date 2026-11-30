@@ -268,7 +268,7 @@ MediCalc-Pro/
 | `www/css/app.css` | Styling, themes and responsive layout |
 | `www/js/calc.js` | Pure mathematical and laboratory calculation functions |
 | `www/js/registry.js` | Calculator definitions, input fields, validation and results |
-| `www/js/app.js` | UI, navigation, settings and subscription gate |
+| `www/js/app.js` | UI, navigation, settings and ** subscription gate ** |
 | `www/manifest.webmanifest` | Progressive Web App configuration |
 | `www/sw.js` | Web application offline caching |
 | `android-assets/res/` | Android launcher icons |
