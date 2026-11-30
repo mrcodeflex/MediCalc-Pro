@@ -7,15 +7,7 @@
 ![Capacitor](https://img.shields.io/badge/Capacitor-8-119EFF?logo=capacitor&logoColor=white)
 ![Calculators](https://img.shields.io/badge/calculators-17-0ea5e9)
 
-<p align="center">
-  <img src="docs/screenshots/home.png" alt="Home screen with search, category filters and the calculator list" width="210">
-  &nbsp;
-  <img src="docs/screenshots/form.png" alt="eGFR calculator form with unit toggles" width="210">
-  &nbsp;
-  <img src="docs/screenshots/result-acr.png" alt="Urine ACR result with KDIGO stage scale" width="210">
-  &nbsp;
-  <img src="docs/screenshots/result-dark.png" alt="eGFR result in dark mode" width="210">
-</p>
+
 
  <div align="center">
 
